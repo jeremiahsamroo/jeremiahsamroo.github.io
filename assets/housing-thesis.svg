@@ -1,19 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
-  <rect width="1200" height="900" fill="#f5f8ff"/>
-  <!-- bars: sub-indices -->
-  <rect x="640" y="480" width="110" height="300" rx="10" fill="#c7d6fb"/>
-  <rect x="790" y="400" width="110" height="380" rx="10" fill="#93b4f8"/>
-  <rect x="940" y="270" width="110" height="510" rx="10" fill="#1d4ed8"/>
-  <line x1="90" y1="780" x2="1110" y2="780" stroke="#c9d2e0" stroke-width="6" stroke-linecap="round"/>
-  <!-- houses -->
-  <g fill="none" stroke="#5c6a82" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M130 780 v-190 l110 -95 110 95 v190"/>
-    <path d="M205 780 v-115 h70 v115"/>
-    <path d="M390 780 v-140 l85 -72 85 72 v140"/>
+  <rect width="1200" height="900" fill="#ffffff"/>
+  <text x="80" y="158" font-family="system-ui, sans-serif" font-size="46" fill="#333333">Regulatory stringency and home values</text>
+  <text x="80" y="204" font-family="system-ui, sans-serif" font-size="32" fill="#666666">WRLURI coefficient by specification</text>
+  <rect x="150" y="230" width="1010" height="460" fill="#ebebeb"/>
+  <g stroke="#ffffff" stroke-width="3">
+    <line x1="150" y1="580" x2="1160" y2="580"/>
+    <line x1="150" y1="470" x2="1160" y2="470"/>
+    <line x1="150" y1="360" x2="1160" y2="360"/>
+    <line x1="150" y1="250" x2="1160" y2="250"/>
   </g>
-  <circle cx="475" cy="690" r="10" fill="#5c6a82"/>
-  <text x="640" y="842" font-family="system-ui, sans-serif" font-size="28" fill="#8a94a6">Density</text>
-  <text x="782" y="842" font-family="system-ui, sans-serif" font-size="28" fill="#8a94a6">Supply</text>
-  <text x="912" y="842" font-family="system-ui, sans-serif" font-size="28" fill="#8a94a6">Approval delays</text>
-  <text x="90" y="140" font-family="system-ui, sans-serif" font-size="34" fill="#33415c">Which regulation binds?</text>
+  <g font-family="system-ui, sans-serif" font-size="30" fill="#4d4d4d" text-anchor="end">
+    <text x="138" y="698">$0</text>
+    <text x="138" y="588">$50k</text>
+    <text x="138" y="478">$100k</text>
+    <text x="138" y="368">$150k</text>
+    <text x="138" y="258">$200k</text>
+  </g>
+  <!-- baseline y=690, 2.2 px per $1k -->
+  <rect x="210" y="235" width="220" height="455" fill="#619cff"/>
+  <rect x="545" y="382" width="220" height="308" fill="#619cff"/>
+  <rect x="880" y="539" width="220" height="151" fill="#619cff"/>
+  <g font-family="system-ui, sans-serif" font-size="36" fill="#333333" text-anchor="middle">
+    <text x="320" y="222">$206,938</text>
+    <text x="655" y="369">$139,816</text>
+    <text x="990" y="526">$68,614</text>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="36" fill="#4d4d4d" text-anchor="middle">
+    <text x="320" y="742">Baseline</text>
+    <text x="655" y="742">+ controls</text>
+    <text x="990" y="742">+ state FE</text>
+  </g>
 </svg>
