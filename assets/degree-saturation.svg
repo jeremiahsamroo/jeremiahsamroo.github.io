@@ -1,15 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
-  <rect width="1200" height="900" fill="#f5f8ff"/>
-  <!-- step bars: degree saturation -->
-  <rect x="120" y="600" width="150" height="180" rx="10" fill="#c7d6fb"/>
-  <rect x="310" y="520" width="150" height="260" rx="10" fill="#a9c2f9"/>
-  <rect x="500" y="440" width="150" height="340" rx="10" fill="#7ea3f6"/>
-  <rect x="690" y="360" width="150" height="420" rx="10" fill="#4f7ef2"/>
-  <rect x="880" y="290" width="150" height="490" rx="10" fill="#1d4ed8"/>
-  <line x1="90" y1="780" x2="1110" y2="780" stroke="#c9d2e0" stroke-width="6" stroke-linecap="round"/>
-  <!-- housing CPI line -->
-  <polyline points="120,560 340,505 560,430 780,350 1030,235" fill="none" stroke="#e07b39" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="1030" cy="235" r="14" fill="#e07b39"/>
-  <text x="90" y="140" font-family="system-ui, sans-serif" font-size="34" fill="#33415c">Degree saturation vs. housing CPI</text>
-  <text x="120" y="842" font-family="system-ui, sans-serif" font-size="28" fill="#8a94a6">Share of degree holders, by metro</text>
+<rect width="1200" height="900" fill="#ffffff"/>
+<text x="80" y="158" font-family="system-ui, sans-serif" font-size="46" fill="#333333">Degree saturation and homeownership</text>
+<text x="80" y="204" font-family="system-ui, sans-serif" font-size="30" fill="#666666">Event-study coefficients by period, treated vs. control metros</text>
+<rect x="150" y="230" width="1010" height="460" fill="#ebebeb"/>
+<line x1="150" y1="608" x2="1160" y2="608" stroke="#ffffff" stroke-width="3"/>
+<text x="138" y="618" font-family="system-ui, sans-serif" font-size="30" fill="#4d4d4d" text-anchor="end">-.06</text>
+<line x1="150" y1="534" x2="1160" y2="534" stroke="#ffffff" stroke-width="3"/>
+<text x="138" y="544" font-family="system-ui, sans-serif" font-size="30" fill="#4d4d4d" text-anchor="end">-.04</text>
+<line x1="150" y1="460" x2="1160" y2="460" stroke="#ffffff" stroke-width="3"/>
+<text x="138" y="470" font-family="system-ui, sans-serif" font-size="30" fill="#4d4d4d" text-anchor="end">-.02</text>
+<line x1="150" y1="386" x2="1160" y2="386" stroke="#ffffff" stroke-width="3"/>
+<text x="138" y="396" font-family="system-ui, sans-serif" font-size="30" fill="#4d4d4d" text-anchor="end">0</text>
+<line x1="150" y1="312" x2="1160" y2="312" stroke="#ffffff" stroke-width="3"/>
+<text x="138" y="322" font-family="system-ui, sans-serif" font-size="30" fill="#4d4d4d" text-anchor="end">0.02</text>
+<rect x="205" y="368" width="130" height="18" fill="#b0b0b0"/>
+<line x1="270" y1="297" x2="270" y2="440" stroke="#333333" stroke-width="4"/>
+<line x1="256" y1="297" x2="284" y2="297" stroke="#333333" stroke-width="4"/>
+<line x1="256" y1="440" x2="284" y2="440" stroke="#333333" stroke-width="4"/>
+<text x="270" y="281" font-family="system-ui, sans-serif" font-size="34" fill="#333333" text-anchor="middle">+0.005</text>
+<text x="270" y="742" font-family="system-ui, sans-serif" font-size="32" fill="#4d4d4d" text-anchor="middle">2006–07 pre</text>
+<rect x="405" y="386" width="130" height="96" fill="#619cff"/>
+<line x1="470" y1="415" x2="470" y2="549" stroke="#333333" stroke-width="4"/>
+<line x1="456" y1="415" x2="484" y2="415" stroke="#333333" stroke-width="4"/>
+<line x1="456" y1="549" x2="484" y2="549" stroke="#333333" stroke-width="4"/>
+<text x="470" y="591" font-family="system-ui, sans-serif" font-size="34" fill="#333333" text-anchor="middle">-0.026</text>
+<text x="470" y="742" font-family="system-ui, sans-serif" font-size="32" fill="#4d4d4d" text-anchor="middle">2008–11</text>
+<rect x="605" y="386" width="130" height="63" fill="#619cff"/>
+<line x1="670" y1="355" x2="670" y2="543" stroke="#333333" stroke-width="4"/>
+<line x1="656" y1="355" x2="684" y2="355" stroke="#333333" stroke-width="4"/>
+<line x1="656" y1="543" x2="684" y2="543" stroke="#333333" stroke-width="4"/>
+<text x="670" y="585" font-family="system-ui, sans-serif" font-size="34" fill="#333333" text-anchor="middle">-0.017</text>
+<text x="670" y="742" font-family="system-ui, sans-serif" font-size="32" fill="#4d4d4d" text-anchor="middle">2012–15</text>
+<rect x="805" y="386" width="130" height="130" fill="#619cff"/>
+<line x1="870" y1="435" x2="870" y2="597" stroke="#333333" stroke-width="4"/>
+<line x1="856" y1="435" x2="884" y2="435" stroke="#333333" stroke-width="4"/>
+<line x1="856" y1="597" x2="884" y2="597" stroke="#333333" stroke-width="4"/>
+<text x="870" y="639" font-family="system-ui, sans-serif" font-size="34" fill="#333333" text-anchor="middle">-0.035</text>
+<text x="870" y="742" font-family="system-ui, sans-serif" font-size="32" fill="#4d4d4d" text-anchor="middle">2016–19</text>
+<rect x="1005" y="386" width="130" height="144" fill="#619cff"/>
+<line x1="1070" y1="451" x2="1070" y2="609" stroke="#333333" stroke-width="4"/>
+<line x1="1056" y1="451" x2="1084" y2="451" stroke="#333333" stroke-width="4"/>
+<line x1="1056" y1="609" x2="1084" y2="609" stroke="#333333" stroke-width="4"/>
+<text x="1070" y="651" font-family="system-ui, sans-serif" font-size="34" fill="#333333" text-anchor="middle">-0.039</text>
+<text x="1070" y="742" font-family="system-ui, sans-serif" font-size="32" fill="#4d4d4d" text-anchor="middle">2020–24</text>
+<line x1="150" y1="368" x2="1160" y2="368" stroke="#d32f2f" stroke-width="4" stroke-dasharray="14 10"/>
+<text x="1145" y="352" font-family="system-ui, sans-serif" font-size="30" fill="#d32f2f" text-anchor="end">pre-period mean (+0.005)</text>
+<text x="80" y="782" font-family="system-ui, sans-serif" font-size="27" fill="#666666">95% CIs, clustered by metro · IPUMS CPS ASEC, N = 286,921 graduates</text>
 </svg>
